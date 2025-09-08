@@ -7,23 +7,13 @@ import Header from "../components/Header.astro";
 
 type Props = CollectionEntry<"blog">["data"];
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+const { title, description, pubDate, updatedDate } = Astro.props;
 ---
 
 <html lang="en">
 	<head>
 		<BaseHead title={title} description={description} />
 		<style>
-			.hero-image {
-				width: 100%;
-				margin-bottom: calc(var(--pico-block-spacing-vertical) * 1.5);
-			}
-			.hero-image img {
-				display: block;
-				margin: 0 auto;
-				border-radius: 12px;
-			}
-
 			.date {
 				display: flex;
 				align-items: center;
@@ -33,16 +23,9 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 		</style>
 	</head>
 
-	<body class="container">
+	<body>
 		<Header />
-		<main class="container">
-			<div class="hero-image">
-				{
-					heroImage && (
-						<Image width={1020} height={510} src={heroImage} alt="" />
-					)
-				}
-			</div>
+		<main>
 			<div>
 				<hgroup>
 					<h1>{title}</h1>
