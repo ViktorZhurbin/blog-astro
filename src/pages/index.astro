@@ -16,9 +16,6 @@ const posts = (await getCollection("blog"))
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 		<style>
-			article {
-			}
-
 			h4 {
 				margin: 0;
 			}
@@ -34,7 +31,7 @@ const posts = (await getCollection("blog"))
 			}
 		</style>
 	</head>
-	<body>
+	<body class="container">
 		<Header />
 		<main>
 			<section>
